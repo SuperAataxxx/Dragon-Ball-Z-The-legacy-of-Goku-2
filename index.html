@@ -1,1 +1,49 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Dragon Ball Z: The Legacy of Goku II</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #070b14;
+      color: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      overflow: hidden;
+    }
+    #game-wrap {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #game {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-wrap">
+    <div id="game"></div>
+  </div>
 
+  <script>
+    const BASE_URL = "https://superaataxxx.github.io/Dragon-Ball-Z-The-legacy-of-Goku-2/";
+    const ROM_FILE = "Dragon Ball Z - The Legacy of Goku 2.gba";
+
+    window.EJS_player = "#game";
+    window.EJS_core = "gba";
+    window.EJS_gameName = "Dragon Ball Z - The Legacy of Goku II";
+    window.EJS_color = "#0066ff";
+    window.EJS_startOnLoaded = true;
+    window.EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
+    window.EJS_gameUrl = BASE_URL + encodeURIComponent(ROM_FILE);
+  </script>
+  <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
+</body>
+</html>
